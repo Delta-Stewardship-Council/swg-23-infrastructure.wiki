@@ -22,11 +22,17 @@
 - R failed in downloading Protected Ares shapefiles. Error: out of 60 seconds was reached.
 - Error unzipping `i07-habitat-delta-1977` (I think it has to do with file paths of where the original file is downloaded). However, the `habitatDelta1977` folder with shapefiles is in the repo, so I was able to run line 60, 62 and 71.
 - subsidence data. Error: HTTP status was "404 Not Found".
-- line 102 Groundwater sustainability: reads csv form source, but dataframe is not saved into an object.
+- line 102 Groundwater sustainability: reads csv from source, but dataframe is not saved into an object.
 - Native Species Richness: Files are in the repo. Updated file path to make it reproducible and not based on Trinh's machine.
 - Error trying to download Suisun March data, but data i in the repo. Same error as with Habitat Delta 1977.
 
+### `leveeCorrectionScripts`
 
+#### `leveeFixRules.R`
+- Fixing file path to `boundaryPolygons.R` (line 236)
+- Fixing file path to saving clean data to `data-clean` folder. (line 294)
+
+NEED TO MAKE DISTINCTIONS BETWEEN leveeFix and leveeFixRules + Document file paths that changed in leveeFix.
 
 
 
