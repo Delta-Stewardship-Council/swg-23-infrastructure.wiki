@@ -28,14 +28,20 @@
 
 ### `leveeCorrectionScripts`
 
-#### `leveeFixRules.R`
+#### `leveeFixRules.R` (creates levee areas shapefile and .RData)
 - Fixing file path to `boundaryPolygons.R` (line 236)
-- Fixing file path to saving clean data to `data-clean` folder. (line 294)
+- Fixing file path to save clean data to the `data-clean` folder. (line 294)
 
-NEED TO MAKE DISTINCTIONS BETWEEN leveeFix and leveeFixRules + Document file paths that changed in leveeFix.
+#### `leveeeFix.R` (creates Fixed levees shapefiles)
+- Fixing file path to save clean data to the `data-clean` folder. (lines 1129, 1134, 1242)
 
 
+### overlappingPolygon
+- No issues tunning the exploration script
 
+#### `managedWetlands.R`
+- `managedWetlands` data not found -- WHERE DO WE DOWNLOAD THIS THAT?
+- Fixed file path to clean data (line 24)
 
 
 
