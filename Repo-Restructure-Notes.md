@@ -40,7 +40,7 @@
 - No issues tunning the exploration script
 
 #### `managedWetlands.R`
-- `managedWetlands` data not found -- WHERE DO WE DOWNLOAD THIS THAT?
+- `managedWetlands` data not found -- THIS LIVES IN SHARE POINT - CONSIDER PUBLISHING TO KNB AND HAVE A REPRODUCIBLE WAY OF READING IN THE DATA INTO THIS PROJECT.
 - Fixed file path to clean data (line 24)
 
 
